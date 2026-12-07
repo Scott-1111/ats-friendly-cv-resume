@@ -143,8 +143,8 @@ The header prints **real text** next to each icon so ATS software can still read
 | File | Shown next to |
 | :--- | :--- |
 | `images/Email.png` | Email address |
-| `images/Phone.png` | Phone number |
-| `images/Website.png` | Personal site |
+| `images/viber.png` | Phone / Viber number |
+| `images/web.png` | Personal site |
 | `images/LinkedIn.png` | LinkedIn profile |
 | `images/Github.png` | GitHub profile |
 
@@ -203,7 +203,7 @@ Copy a template if you want role-specific versions (`resume-software.tex`, `cv-a
 ├── resume.tex      # one-page resume
 ├── contact.tex     # shared name and links
 ├── style.tex       # shared layout and icon helpers
-├── images/         # Email, Phone, Website, LinkedIn, Github
+├── images/         # Email, viber, web, LinkedIn, Github
 ├── build.ps1       # Windows
 ├── build.sh        # macOS / Linux
 ├── LICENSE
