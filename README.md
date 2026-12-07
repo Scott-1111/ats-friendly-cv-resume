@@ -26,6 +26,28 @@
 | **Experience** | Full work history (sample has 9 roles) | Top **4** roles, condensed bullets |
 | **Also includes** | Affiliations, long cert list, research, references | Compact skills, selected certs, leadership line |
 | **Shared files** | `contact.tex` + `style.tex` + `images/` | same |
+| **Sample PDF** | [`samples/cv.pdf`](samples/cv.pdf) | [`samples/resume.pdf`](samples/resume.pdf) |
+
+---
+
+## Sample output
+
+Pre-built mock PDFs and page previews (using the fictional Alex M. Rivera data) live in [`samples/`](samples/):
+
+| One-page Resume ([PDF](samples/resume.pdf)) | Full CV — Page 1 of 3 ([PDF](samples/cv.pdf)) |
+| :---: | :---: |
+| [![Sample one-page resume](samples/resume-1.png)](samples/resume.pdf) | [![Sample CV page 1](samples/cv-1.png)](samples/cv.pdf) |
+
+<details>
+<summary><strong>View CV pages 2 &amp; 3</strong></summary>
+
+<br/>
+
+| CV — Page 2 | CV — Page 3 |
+| :---: | :---: |
+| [![Sample CV page 2](samples/cv-2.png)](samples/cv.pdf) | [![Sample CV page 3](samples/cv-3.png)](samples/cv.pdf) |
+
+</details>
 
 ```mermaid
 flowchart LR
@@ -204,6 +226,7 @@ Copy a template if you want role-specific versions (`resume-software.tex`, `cv-a
 ├── contact.tex     # shared name and links
 ├── style.tex       # shared layout and icon helpers
 ├── images/         # Email, viber, web, LinkedIn, Github
+├── samples/        # pre-built mock CV & resume PDFs + previews
 ├── build.ps1       # Windows
 ├── build.sh        # macOS / Linux
 ├── LICENSE

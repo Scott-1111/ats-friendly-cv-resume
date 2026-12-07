@@ -24,6 +24,7 @@ build/**
 
 # Generated PDFs (build them locally; do not commit personal PDFs)
 *.pdf
+!samples/*.pdf
 
 # OS and editor noise
 .DS_Store
